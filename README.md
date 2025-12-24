@@ -50,7 +50,7 @@ The platform helps operations / support teams stay **ahead of escalations** by a
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/TermSense.git
+git clone https://github.com/deedi80/TermSense.git
 cd TermSense
 
 # Install dependencies
